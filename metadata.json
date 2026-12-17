@@ -1,0 +1,6 @@
+{
+  "name": "Mishal & Hassan — Wedding Invitation",
+  "description": "A luxury bilingual digital Pakistani wedding invitation experience for Mishal and Hassan with personalized guest links and a private invitation management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
